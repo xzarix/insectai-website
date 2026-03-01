@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>InsectAI — Identify Insects Instantly with AI</title>
+    <title>InsectAI Pro — AI-Powered Pest Identification & Crop Protection</title>
+    <meta name="description" content="Identify pests instantly with AI. Get 3 types of treatment plans, exact dosage calculations, and GPS pest mapping. Built for farmers, agronomists & agriculture professionals.">
+    <meta name="keywords" content="pest identifier, insect identification, treatment plans, dose calculator, GPS pest mapping, agriculture, crop protection, IPM">
     <style>
         :root {
-            --green-dark: #2d6a4f;
-            --green-mid: #40916c;
-            --green-light: #95d5b2;
-            --green-pale: #d8f3dc;
+            --primary: #1B998B;
+            --secondary: #0D3B66;
+            --accent: #F4845F;
             --bg: #f8faf9;
             --text: #1b1b1b;
             --text-muted: #555;
@@ -33,7 +34,7 @@
             z-index: 10;
         }
         nav a {
-            color: var(--green-dark);
+            color: var(--secondary);
             text-decoration: none;
             margin: 0 1rem;
             font-size: 0.95rem;
@@ -43,28 +44,34 @@
 
         /* Hero */
         .hero {
-            background: linear-gradient(135deg, var(--green-dark) 0%, var(--green-mid) 50%, #52b788 100%);
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--primary) 50%, #2dc68a 100%);
             color: #fff;
             text-align: center;
             padding: 5rem 1.5rem 4rem;
         }
         .hero h1 {
-            font-size: 3rem;
+            font-size: 2.8rem;
             font-weight: 800;
             margin-bottom: 0.6rem;
             letter-spacing: -0.5px;
         }
         .hero .tagline {
-            font-size: 1.25rem;
-            opacity: 0.9;
-            max-width: 560px;
+            font-size: 1.2rem;
+            opacity: 0.95;
+            max-width: 620px;
+            margin: 0 auto 1rem;
+        }
+        .hero .subtagline {
+            font-size: 1rem;
+            opacity: 0.8;
+            max-width: 540px;
             margin: 0 auto 2rem;
         }
         .hero .cta {
             display: inline-block;
-            background: #fff;
-            color: var(--green-dark);
-            padding: 0.85rem 2.2rem;
+            background: var(--accent);
+            color: #fff;
+            padding: 0.9rem 2.4rem;
             border-radius: 50px;
             font-size: 1.05rem;
             font-weight: 600;
@@ -73,14 +80,20 @@
         }
         .hero .cta:hover {
             transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+        }
+        .hero .cta-sub {
+            display: block;
+            margin-top: 0.8rem;
+            font-size: 0.85rem;
+            opacity: 0.7;
         }
 
         /* Features */
         .section-title {
             text-align: center;
             font-size: 1.8rem;
-            color: var(--green-dark);
+            color: var(--secondary);
             margin-bottom: 0.4rem;
         }
         .section-subtitle {
@@ -112,12 +125,12 @@
             box-shadow: 0 8px 24px rgba(0,0,0,0.08);
         }
         .feature-card .icon { font-size: 2.5rem; margin-bottom: 0.8rem; }
-        .feature-card h3 { font-size: 1.15rem; color: var(--green-dark); margin-bottom: 0.5rem; }
+        .feature-card h3 { font-size: 1.15rem; color: var(--secondary); margin-bottom: 0.5rem; }
         .feature-card p { font-size: 0.92rem; color: var(--text-muted); margin: 0; }
 
         /* How it Works */
         .how-it-works {
-            background: var(--green-pale);
+            background: #e8f5f2;
             padding: 4rem 1.5rem;
         }
         .steps {
@@ -139,14 +152,37 @@
             width: 50px;
             height: 50px;
             border-radius: 50%;
-            background: var(--green-dark);
+            background: var(--primary);
             color: #fff;
             font-size: 1.3rem;
             font-weight: 700;
             margin-bottom: 0.8rem;
         }
-        .step h3 { font-size: 1.05rem; color: var(--green-dark); margin-bottom: 0.3rem; }
+        .step h3 { font-size: 1.05rem; color: var(--secondary); margin-bottom: 0.3rem; }
         .step p { font-size: 0.9rem; color: var(--text-muted); }
+
+        /* Audience */
+        .audience {
+            max-width: 800px;
+            margin: 3rem auto;
+            padding: 2rem 1.5rem;
+            text-align: center;
+        }
+        .audience-tags {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.8rem;
+            margin-top: 1.2rem;
+        }
+        .audience-tag {
+            background: var(--primary);
+            color: #fff;
+            padding: 0.5rem 1.2rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
 
         /* CTA Bottom */
         .cta-section {
@@ -155,20 +191,20 @@
             max-width: 600px;
             margin: 0 auto;
         }
-        .cta-section h2 { font-size: 1.8rem; color: var(--green-dark); margin-bottom: 0.6rem; }
+        .cta-section h2 { font-size: 1.8rem; color: var(--secondary); margin-bottom: 0.6rem; }
         .cta-section p { color: var(--text-muted); margin-bottom: 1.5rem; }
         .cta-section .cta {
             display: inline-block;
-            background: var(--green-dark);
+            background: var(--accent);
             color: #fff;
-            padding: 0.85rem 2.2rem;
+            padding: 0.9rem 2.4rem;
             border-radius: 50px;
             font-size: 1.05rem;
             font-weight: 600;
             text-decoration: none;
-            transition: background 0.2s;
+            transition: background 0.2s, transform 0.2s;
         }
-        .cta-section .cta:hover { background: var(--green-mid); }
+        .cta-section .cta:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,0.15); }
 
         footer {
             text-align: center;
@@ -177,97 +213,112 @@
             color: var(--text-muted);
             border-top: 1px solid var(--border);
         }
-        footer a { color: var(--green-dark); margin: 0 0.5rem; }
+        footer a { color: var(--secondary); margin: 0 0.5rem; }
 
         @media (max-width: 600px) {
-            .hero h1 { font-size: 2rem; }
-            .hero .tagline { font-size: 1.05rem; }
+            .hero h1 { font-size: 1.8rem; }
+            .hero .tagline { font-size: 1rem; }
         }
     </style>
 </head>
 <body>
     <nav>
         <a href="/">Home</a>
-        <a href="/privacy/">Privacy Policy</a>
-        <a href="/support/">Support</a>
+        <a href="/insectai-website/privacy/">Privacy Policy</a>
+        <a href="/insectai-website/support/">Support</a>
     </nav>
 
     <section class="hero">
-        <h1>InsectAI</h1>
-        <p class="tagline">Point your camera at any insect and instantly discover what it is. Powered by cutting-edge artificial intelligence.</p>
-        <a class="cta" href="https://apps.apple.com" target="_blank" rel="noopener">Download on the App Store</a>
+        <h1>AI-Powered Pest Identification &amp; Crop Protection</h1>
+        <p class="tagline">The only app that identifies pests AND gives you treatment plans with exact dosages. 3 treatment types, GPS pest mapping, and weather-based risk alerts.</p>
+        <p class="subtagline">Built for farmers, agronomists &amp; agriculture professionals.</p>
+        <a class="cta" href="https://apps.apple.com/app/insectai/id6759319041" target="_blank" rel="noopener">Download Free on the App Store</a>
+        <span class="cta-sub">Free to scan. Premium unlocks full protection.</span>
     </section>
 
     <section class="features">
-        <h2 class="section-title">Why InsectAI?</h2>
-        <p class="section-subtitle">Everything you need to explore the insect world, right in your pocket.</p>
+        <h2 class="section-title">Complete Crop Protection Toolkit</h2>
+        <p class="section-subtitle">Not just a bug scanner — everything you need to protect your fields.</p>
         <div class="features-grid">
             <div class="feature-card">
-                <div class="icon">&#128248;</div>
-                <h3>Snap &amp; Identify</h3>
-                <p>Take a photo or pick one from your library. Our AI analyzes it in seconds and returns detailed species information.</p>
+                <div class="icon">&#128300;</div>
+                <h3>AI Pest Identification</h3>
+                <p>Snap a photo of any pest and get instant AI-powered identification with confidence scoring, risk assessment, and scientific classification.</p>
             </div>
             <div class="feature-card">
-                <div class="icon">&#129504;</div>
-                <h3>Advanced AI</h3>
-                <p>Built on state-of-the-art AI from Anthropic, delivering highly accurate identifications you can trust.</p>
+                <div class="icon">&#128203;</div>
+                <h3>3 Treatment Types</h3>
+                <p>Get biological, chemical, and cultural treatment recommendations. Natural predators, active ingredients, crop rotation strategies — all in one place.</p>
             </div>
             <div class="feature-card">
-                <div class="icon">&#127782;&#65039;</div>
-                <h3>Weather Insights</h3>
-                <p>See real-time weather data alongside your sightings to understand insect behavior in context.</p>
+                <div class="icon">&#9878;&#65039;</div>
+                <h3>Dosage Calculator</h3>
+                <p>Enter your field size and crop type. Get exact chemical dosages, water volume, and application rates. Never over-spray or under-treat again.</p>
             </div>
             <div class="feature-card">
                 <div class="icon">&#128205;</div>
-                <h3>Location Aware</h3>
-                <p>Automatic location tagging helps narrow down species and lets you map your discoveries.</p>
+                <h3>GPS Pest Mapping</h3>
+                <p>Track where pests appear on your fields. Build a season-long map of pest pressure zones and share reports with your team.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon">&#127782;&#65039;</div>
+                <h3>Weather-Based Risk Alerts</h3>
+                <p>Get real-time weather data and pest risk forecasting. Know before pests strike with predictive alerts for your region.</p>
             </div>
             <div class="feature-card">
                 <div class="icon">&#128218;</div>
-                <h3>Personal Collection</h3>
-                <p>Build a beautiful library of all the insects you have identified. Revisit and learn from past sightings.</p>
-            </div>
-            <div class="feature-card">
-                <div class="icon">&#128274;</div>
-                <h3>Private &amp; Secure</h3>
-                <p>Sign in with Apple or email. Your data is encrypted, private, and never sold to third parties.</p>
+                <h3>100+ Pest Encyclopedia</h3>
+                <p>Comprehensive database with life cycles, distribution maps, seasonal activity, and identification tips for over 100 agricultural pests.</p>
             </div>
         </div>
     </section>
 
     <section class="how-it-works">
         <h2 class="section-title">How It Works</h2>
-        <p class="section-subtitle">Three simple steps to identify any insect.</p>
+        <p class="section-subtitle">Three steps to protect your crops.</p>
         <div class="steps">
             <div class="step">
                 <div class="number">1</div>
                 <h3>Capture</h3>
-                <p>Take a photo of the insect using your camera or select one from your photo library.</p>
+                <p>Take a photo of the pest using your camera or select one from your photo library.</p>
             </div>
             <div class="step">
                 <div class="number">2</div>
-                <h3>Analyze</h3>
-                <p>Our AI examines the image, cross-referencing thousands of species in real time.</p>
+                <h3>Identify &amp; Assess</h3>
+                <p>AI analyzes the image in seconds. Get species name, confidence level, risk assessment, and life stage detection.</p>
             </div>
             <div class="step">
                 <div class="number">3</div>
-                <h3>Discover</h3>
-                <p>Get detailed results including species name, description, habitat info, and fun facts.</p>
+                <h3>Treat &amp; Protect</h3>
+                <p>Receive treatment plans with exact dosages, application timing, and integrated pest management strategies.</p>
             </div>
         </div>
     </section>
 
+    <section class="audience">
+        <h2 class="section-title">Built for Agricultural Professionals</h2>
+        <p class="section-subtitle">Your pocket entomologist for the field.</p>
+        <div class="audience-tags">
+            <span class="audience-tag">Farmers</span>
+            <span class="audience-tag">Agronomists</span>
+            <span class="audience-tag">Extension Workers</span>
+            <span class="audience-tag">Agriculture Students</span>
+            <span class="audience-tag">Crop Consultants</span>
+            <span class="audience-tag">IPM Specialists</span>
+        </div>
+    </section>
+
     <section class="cta-section">
-        <h2>Start Exploring Today</h2>
-        <p>Download InsectAI and turn every walk into a nature discovery adventure.</p>
-        <a class="cta" href="https://apps.apple.com" target="_blank" rel="noopener">Get InsectAI for iOS</a>
+        <h2>Start Protecting Your Crops Today</h2>
+        <p>Download InsectAI Pro and get instant pest identification with actionable treatment plans. Free to scan, premium for full protection.</p>
+        <a class="cta" href="https://apps.apple.com/app/insectai/id6759319041" target="_blank" rel="noopener">Get InsectAI Pro for iOS</a>
     </section>
 
     <footer>
-        <p>&copy; 2026 InsectAI. All rights reserved.</p>
+        <p>&copy; 2026 InsectAI Pro. All rights reserved.</p>
         <p>
-            <a href="/privacy/">Privacy Policy</a>
-            <a href="/support/">Support</a>
+            <a href="/insectai-website/privacy/">Privacy Policy</a>
+            <a href="/insectai-website/support/">Support</a>
             <a href="mailto:support@insectai.app">Contact</a>
         </p>
     </footer>
